@@ -1,4 +1,4 @@
-> **Documento histórico (11/12/2026).** Proposta e correções que reescreveram a documentação do GOWPS3. Os links relativos referem-se à estrutura do repositório [GOWPS3](https://github.com/celsomatosjunior/GOWPS3/tree/native-recomp), não a este espelho.
+> **Documento histórico (11/12/2026).** Proposta e correções que reescreveram a documentação do GOWPS3. Os links relativos referem-se à estrutura do repositório GOWPS3, não a este espelho.
 
 # Reorganização e correção da documentação do GOW3 nativo
 

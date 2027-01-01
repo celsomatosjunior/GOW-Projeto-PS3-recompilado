@@ -32,7 +32,7 @@ jogos e, aos poucos, aproveitando os recursos dos computadores atuais. O trabalh
 **Atenção:** os ~39–40 quadros por segundo foram medidos no computador de desenvolvimento (Ryzen 9 5950X e Radeon
 RX 9070 XT), com dados que hoje só são gerados lá. Quem compila a partir deste repositório ainda não chega a esse
 número: o último teste de instalação limpa (02/12/2026, outro protocolo, uma só máquina) chegou a ~19. O que falta
-está em [Reprodutibilidade](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/REPRODUTIBILIDADE.md).
+está em Reprodutibilidade.
 
 **Em que estamos trabalhando agora (29/12/2026):** a EDGE, a biblioteca de geometria do jogo, ocupa 3 SPUs durante
 quase todo o quadro. Estudamos rodá-la em 4. O protótipo funciona nas cenas testadas, mas está **suspenso para
@@ -52,10 +52,10 @@ origem ainda não foi determinada: pode envolver código, driver, hardware ou in
 mostra que as taxas são iguais.
 
 Uma pesquisa externa propôs quatro frentes; conferidas no nosso código e no jogo, nenhuma mostrou tempo evitável que
-justifique uma implementação agora. Detalhes no [relatório de 24 a 29/12](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/RELATORIO_2026-12-29.md)
-(com errata) e no [relatório consolidado](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/RELATORIO_CONSOLIDADO_2026-12-29.md), que cobre o projeto desde outubro.
+justifique uma implementação agora. Detalhes no relatório de 24 a 29/12
+(com errata) e no relatório consolidado, que cobre o projeto desde outubro.
 
-Números, componentes ligados, experimentos em andamento e problemas abertos: [Estado atual](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ESTADO_ATUAL.md).
+Números, componentes ligados, experimentos em andamento e problemas abertos: Estado atual.
 
 ## O que estamos construindo
 
@@ -67,7 +67,7 @@ Isso exige muito mais do que gerar um executável. É preciso reproduzir os serv
 gerenciamento de tarefas dos SPUs (SPURS e os jobs Wws/EDGE), a memória e a sincronização entre os processadores, os
 controles, os vídeos, os saves e a comunicação com o renderizador.
 
-Como tudo isso se encaixa: [Arquitetura](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ARQUITETURA.md).
+Como tudo isso se encaixa: Arquitetura.
 
 ## Qual é a relação com o RPCS3?
 
@@ -79,7 +79,7 @@ jogo roda **recompilado**. Do [RPCS3](https://rpcs3.net) vêm:
 - na instalação do usuário, a **conversão do EBOOT** e de bibliotecas do firmware dele.
 
 O ramo `main` deste repositório guarda uma etapa anterior: um launcher que roda o jogo no RPCS3. Ele não é a
-recompilação nativa; só este README é espelhado nele. Veja [docs/GOW3_PS3_PC.md](https://github.com/celsomatosjunior/GOWPS3/blob/main/docs/GOW3_PS3_PC.md).
+recompilação nativa; só este README é espelhado nele. Veja docs/GOW3_PS3_PC.md.
 
 ## A trajetória até aqui
 
@@ -95,8 +95,8 @@ recompilação nativa; só este README é espelhado nele. Veja [docs/GOW3_PS3_PC
 | 17/12/2026 | Executor nativo do ModelServerPrep (wid 4): +0,53 q/s na horda (t 2,99) e +0,65 no início de Gaia; ~39,2 quadros reais por segundo nos dois cenários |
 | 23/12/2026 | Comandos enviados à GPU a cada 250 desenhos: +0,9 q/s na horda (t 2,01) e +1,3 no início de Gaia (t 3,42), p99 menor nos dois; ~39,5–39,9 quadros reais por segundo |
 
-Cada passo, com as medidas e os experimentos descartados: [Histórico](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/game/HISTORICO.md). A evolução por
-protocolo: [Medições](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/MEDICOES.md).
+Cada passo, com as medidas e os experimentos descartados: Histórico. A evolução por
+protocolo: Medições.
 
 ## Nosso objetivo
 
@@ -115,23 +115,23 @@ O sonho é levar essa base aos demais God of War do PS3. Hoje, o título em dese
 Cada mudança passa por testes diferenciais, reprodução de jobs SPU gravados, modo de conferência ("sombra"), A/B no
 jogo em pares alternados com critério fixado antes, testes longos e conferência de saves e de imagem. Compilar não é
 funcionar; um resultado vale só para o que foi testado; e "nenhuma diferença detectada" não prova igualdade.
-Detalhes: [Medições](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/MEDICOES.md) e [Validação](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/VALIDACAO.md).
+Detalhes: Medições e Validação.
 
 ## Documentação
 
 | Documento | Para quê |
 |---|---|
-| [Estado atual](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ESTADO_ATUAL.md) | versão funcional, números, o que está ligado, problemas abertos |
-| [Instalação e uso](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/game/LEIA-ME.md) | compilar e rodar |
-| [Reprodutibilidade](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/REPRODUTIBILIDADE.md) | o que é publicado, o que é gerado no PC do usuário e o que falta |
-| [Arquitetura](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ARQUITETURA.md) | como o sistema funciona |
-| [Medições](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/MEDICOES.md) | como medimos e decidimos |
-| [Relatório de 24 a 29/12](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/RELATORIO_2026-12-29.md) | lock de linha, GPU sem resposta (com errata), pesquisa externa e EDGE em 4 SPUs |
-| [Relatório consolidado](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/RELATORIO_CONSOLIDADO_2026-12-29.md) | de 15/10 a 29/12: decisões, candidatos, estabilidade, diagnóstico e lacunas |
-| [Validação](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/VALIDACAO.md) | o que foi testado e o que falta |
-| [Histórico](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/game/HISTORICO.md) | o diário do projeto |
-| [Origem dos componentes](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ORIGEM_COMPONENTES.md) | código de terceiros e licenças |
-| [Pasta `native`](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/README.md) | índice da recompilação nativa |
+| Estado atual | versão funcional, números, o que está ligado, problemas abertos |
+| Instalação e uso | compilar e rodar |
+| Reprodutibilidade | o que é publicado, o que é gerado no PC do usuário e o que falta |
+| Arquitetura | como o sistema funciona |
+| Medições | como medimos e decidimos |
+| Relatório de 24 a 29/12 | lock de linha, GPU sem resposta (com errata), pesquisa externa e EDGE em 4 SPUs |
+| Relatório consolidado | de 15/10 a 29/12: decisões, candidatos, estabilidade, diagnóstico e lacunas |
+| Validação | o que foi testado e o que falta |
+| Histórico | o diário do projeto |
+| Origem dos componentes | código de terceiros e licenças |
+| Pasta `native` | índice da recompilação nativa |
 
 ### Ramos
 
@@ -143,7 +143,7 @@ Detalhes: [Medições](https://github.com/celsomatosjunior/GOWPS3/blob/native-re
 
 Este repositório não distribui arquivos do jogo, firmware, chaves, saves, nem executáveis ou fontes gerados a partir
 do código do jogo. Tudo isso é preparado no computador do usuário, com os arquivos dele. O verificador
-[`check_no_game_data.py`](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/tools/check_no_game_data.py) roda a cada envio e ajuda a impedir uma publicação
+`check_no_game_data.py` roda a cada envio e ajuda a impedir uma publicação
 acidental; ele não substitui a revisão do que é enviado.
 
 ## Créditos e agradecimentos
@@ -161,7 +161,7 @@ Este trabalho só é possível graças a ferramentas abertas, a pesquisas e à c
 - **[SpartanPort](https://github.com/FelipePrado0/SpartanPort)**, de Felipe Prado: referência de arquitetura e de
   experiência de uso.
 - **Os colaboradores e autores das demais dependências**, identificados nos arquivos e no
-  [inventário de componentes](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ORIGEM_COMPONENTES.md).
+  inventário de componentes.
 
 Desenvolvimento auxiliado pelo **Claude, da Anthropic**, sob direção e acompanhamento do autor do projeto.
 
@@ -170,9 +170,9 @@ original completo como espelho. Autoria, créditos e licenças são preservados.
 
 ## Licença e aviso
 
-O código deste repositório é distribuído sob **GPL-2.0-only**, conforme o arquivo [LICENSE](https://github.com/celsomatosjunior/GOWPS3/blob/main/LICENSE), respeitadas as
+O código deste repositório é distribuído sob **GPL-2.0-only**, conforme o arquivo LICENSE, respeitadas as
 licenças e os avisos dos componentes de terceiros. Um executável que liga a ponte do RSX é GPL-2.0 (ver
-[Origem dos componentes](https://github.com/celsomatosjunior/GOWPS3/blob/native-recomp/native/docs/ORIGEM_COMPONENTES.md)).
+Origem dos componentes).
 
 A licença do projeto não abrange os jogos, o firmware nem outros conteúdos dos respectivos titulares.
 

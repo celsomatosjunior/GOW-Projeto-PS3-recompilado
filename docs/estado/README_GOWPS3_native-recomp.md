@@ -79,7 +79,7 @@ jogo roda **recompilado**. Do [RPCS3](https://rpcs3.net) vêm:
 - na instalação do usuário, a **conversão do EBOOT** e de bibliotecas do firmware dele.
 
 O ramo `main` deste repositório guarda uma etapa anterior: um launcher que roda o jogo no RPCS3. Ele não é a
-recompilação nativa; só este README é espelhado nele. Veja [docs/GOW3_PS3_PC.md](https://github.com/celsomatosjunior/GOWPS3/blob/3c5e212/docs/GOW3_PS3_PC.md).
+recompilação nativa; só este README é espelhado nele. Veja docs/GOW3_PS3_PC.md.
 
 ## A trajetória até aqui
 
@@ -143,7 +143,7 @@ Detalhes: [Medições](../medicao/MEDICOES.md) e [Validação](../medicao/VALIDA
 
 Este repositório não distribui arquivos do jogo, firmware, chaves, saves, nem executáveis ou fontes gerados a partir
 do código do jogo. Tudo isso é preparado no computador do usuário, com os arquivos dele. O verificador
-[`check_no_game_data.py`](https://github.com/celsomatosjunior/GOWPS3/blob/3c5e212/native/tools/check_no_game_data.py) roda a cada envio e ajuda a impedir uma publicação
+`check_no_game_data.py` roda a cada envio e ajuda a impedir uma publicação
 acidental; ele não substitui a revisão do que é enviado.
 
 ## Créditos e agradecimentos
@@ -170,7 +170,7 @@ original completo como espelho. Autoria, créditos e licenças são preservados.
 
 ## Licença e aviso
 
-O código deste repositório é distribuído sob **GPL-2.0-only**, conforme o arquivo [LICENSE](https://github.com/celsomatosjunior/GOWPS3/blob/3c5e212/LICENSE), respeitadas as
+O código deste repositório é distribuído sob **GPL-2.0-only**, conforme o arquivo LICENSE, respeitadas as
 licenças e os avisos dos componentes de terceiros. Um executável que liga a ponte do RSX é GPL-2.0 (ver
 [Origem dos componentes](../tecnico/ORIGEM_COMPONENTES.md)).
 

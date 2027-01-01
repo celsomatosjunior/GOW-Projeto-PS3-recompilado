@@ -1,7 +1,7 @@
 GOW3 PS3 PC / GOW3 PS3 NATIVE — HISTÓRICO COMPLETO DO PROJETO, PASSO A PASSO
 ==============================================================================
 Autor e idealizador: Dr. Celso Matos Junior
-Repositório: github.com/celsomatosjunior/GOWPS3 (privado)
+Repositório: repositório privado do projeto
 Situação em 27/10/2026 (versão 0.6.0 do analisador)
 
 Objetivo: jogar o God of War III (PS3, BCES00510) no PC com Windows. Isso tem dois caminhos:

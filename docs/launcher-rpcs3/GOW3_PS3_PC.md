@@ -1,6 +1,6 @@
 # GOW3 PS3 PC (aplicativo sobre o RPCS3)
 
-> Parte 1 do projeto. A visão geral está no [README principal](https://github.com/celsomatosjunior/GOWPS3/blob/main/README.md).
+> Parte 1 do projeto. A visão geral está no README principal.
 
 Aplicativo Windows independente para jogar **God of War III (PlayStation 3)** no PC. O pacote traz:
 
@@ -15,7 +15,7 @@ O usuário não instala o RPCS3 separado.
 > Santa Monica Studio.
 
 **Estado: alfa.** Ainda não houve teste do jogo rodando por este aplicativo. Veja
-[docs/RELATORIO_COMPILACAO_TESTES.md](https://github.com/celsomatosjunior/GOWPS3/blob/main/docs/RELATORIO_COMPILACAO_TESTES.md).
+docs/RELATORIO_COMPILACAO_TESTES.md.
 
 ## Como o pacote funciona
 
@@ -38,7 +38,7 @@ A configuração gerada usa só opções que existem no RPCS3, e isso é conferi
 
 ## Compilar
 
-Veja [docs/COMPILACAO.md](https://github.com/celsomatosjunior/GOWPS3/blob/main/docs/COMPILACAO.md). Resumo:
+Veja docs/COMPILACAO.md. Resumo:
 
 - **GitHub Actions** (`.github/workflows/windows.yml`) gera `GOW3_PS3_PC_Windows_x64.zip`, o código-fonte correspondente e o relatório.
 - **Localmente no Windows:** `cmake -S . -B build -G "Visual Studio 17 2022" -A x64` e depois `cmake --build build --config Release`. O RPCS3 é compilado à parte com os scripts do próprio RPCS3.
@@ -56,5 +56,5 @@ GOW3_PS3_PC.exe --game <pasta do jogo>
 
 ## Licença
 
-GPL-2.0-only, a mesma do RPCS3. Componentes de terceiros: [THIRD_PARTY.md](https://github.com/celsomatosjunior/GOWPS3/blob/main/THIRD_PARTY.md).
-Auditoria técnica e riscos jurídicos: [docs/AUDITORIA.md](https://github.com/celsomatosjunior/GOWPS3/blob/main/docs/AUDITORIA.md).
+GPL-2.0-only, a mesma do RPCS3. Componentes de terceiros: THIRD_PARTY.md.
+Auditoria técnica e riscos jurídicos: docs/AUDITORIA.md.

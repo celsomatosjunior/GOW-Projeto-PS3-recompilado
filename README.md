@@ -6,13 +6,8 @@ ordens e pesquisa) e com contribuições da comunidade.
 
 Este repositório é o **espelho organizado da documentação**: estado, decisões, ordens, protocolos de medição,
 resultados, estabilidade, pesquisa e histórico, de 15/10/2026 até 31/12/2026. **Não contém código-fonte, executáveis,
-patches nem scripts.** O código está em:
-
-| Repositório | Conteúdo |
-|---|---|
-| [GOWPS3, ramo `native-recomp`](https://github.com/celsomatosjunior/GOWPS3/tree/native-recomp) | recompilação nativa (PPU, SPU, runtime, ponte RSX, builder) |
-| [GOWPS3, ramo `main`](https://github.com/celsomatosjunior/GOWPS3) | launcher antigo sobre o RPCS3 e README espelhado |
-| Repositório compartilhado (privado) | cópia do `native-recomp` para colaboração |
+patches nem scripts.** O código do projeto fica no repositório privado de desenvolvimento; o link público de
+download do beta será publicado aqui quando o primeiro lançamento estiver pronto.
 
 > **Nenhum arquivo do jogo, firmware, chave, save ou dado derivado do jogo está aqui.** Cada pessoa usa a própria
 > cópia legal do jogo (BCES00510, versão 01.00).
@@ -67,7 +62,7 @@ Linha do tempo completa: [relatório consolidado, seção 2](docs/relatorios/REL
 
 | Pasta | O que tem |
 |---|---|
-| [`docs/estado/`](docs/estado/) | estado atual, LEIA-ME do jogo nativo (receitas de build), READMEs do GOWPS3 |
+| [`docs/estado/`](docs/estado/) | estado atual, LEIA-ME do jogo nativo (receitas de build), READMEs do repositório de desenvolvimento |
 | [`docs/decisoes/`](docs/decisoes/) | **todas as decisões e ordens do Celso em sequência**, e o texto das ordens principais |
 | [`docs/medicao/`](docs/medicao/) | **protocolo vigente**, medições, validação |
 | [`docs/relatorios/`](docs/relatorios/) | relatórios datados (15 dias, 09–10/12, 11/12, 24–29/12, consolidado) |
@@ -90,7 +85,7 @@ Por onde começar: este README → [decisões e ordens](docs/decisoes/DECISOES_E
 - Nenhum arquivo comercial, código proprietário, executável do jogo, chave ou firmware nos repositórios. Todo envio passa
   pela guarda `check_no_game_data.py`.
 - Não implementar contorno de DRM: o EBOOT é convertido pelo RPCS3 do próprio usuário.
-- Não copiar componentes de terceiros sem conferir a licença. O GOWPS3 é **GPL-2.0-only**: código GPL-3.0 só inspira, nunca
+- Não copiar componentes de terceiros sem conferir a licença. O projeto é **GPL-2.0-only**: código GPL-3.0 só inspira, nunca
   é incorporado.
 - Nunca confundir compilação com execução funcional. Não inventar resultados, benchmarks ou testes.
 - Commits em nome do Celso; envio semanal às terças, aos dois repositórios, sem force push.

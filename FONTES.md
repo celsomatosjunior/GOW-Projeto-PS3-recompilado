@@ -1,7 +1,7 @@
 # Fontes deste espelho
 
 Montado em 31/12/2026. Os documentos copiados foram mantidos com o conteúdo original; só os links relativos foram ajustados
-para a nova estrutura (os que apontam para código ou arquivos não copiados levam ao GOWPS3 no commit de origem).
+para a nova estrutura (os que apontavam para código ou arquivos não copiados foram removidos, porque o repositório de desenvolvimento é privado).
 
 | Origem | Commit | O que foi copiado | Para onde |
 |---|---|---|---|
@@ -13,7 +13,7 @@ para a nova estrutura (os que apontam para código ou arquivos não copiados lev
 
 ## O que ficou de fora, de propósito
 
-- Todo código-fonte, scripts, patches, arquivos de build, testes e ferramentas (estão no GOWPS3).
+- Todo código-fonte, scripts, patches, arquivos de build, testes e ferramentas (estão no repositório privado de desenvolvimento).
 - Saídas do analisador e listas de funções (derivadas do jogo), resultados brutos de testes, logs e capturas.
 - Arquivos do jogo, firmware, chaves, saves, executáveis e qualquer dado derivado do jogo.
 - Transcrições brutas das conversas com a IA local: o conteúdo relevante está resumido em

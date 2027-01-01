@@ -144,7 +144,7 @@ Investigue inclusive pequenas funções e otimizações isoladas que, aparenteme
 
 Utilize como principal referência nosso projeto de recompilação nativa de God of War III para Windows:
 
-https://github.com/celsomatosjunior/GOWPS3/tree/native-recomp
+repositório privado do projeto
 
 Compare cada descoberta com nossa arquitetura atual, especialmente:
 

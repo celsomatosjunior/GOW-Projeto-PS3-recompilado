@@ -137,7 +137,7 @@ Todos abaixo estão **desligados por padrão** e fora do build padrão; nenhum f
 - **C3: o lock de linha global vira faixas por linha de 128 B** (`native/ps3recomp-experimental-c3-faixas.patch`,
   chave `PS3_SPU_LL_FAIXAS=64`). A mesma linha continua com a mesma exclusão para PPU, SPUs e host; operações em
   várias linhas pegam as faixas em ordem crescente; o reconhecimento de eventos usa invalidação condicional por
-  geração. Testes concorrentes próprios ([`tests/c3_faixas`](https://github.com/celsomatosjunior/GOWPS3/blob/3c5e212/native/tests/c3_faixas)) sem violações nos três modos, com
+  geração. Testes concorrentes próprios (`tests/c3_faixas`) sem violações nos três modos, com
   controles negativos que detectam as falhas. No jogo (26/12): reprodução do label 0x51 com as faixas 5/5 trava no
   caminho antigo e 0/5 no corrigido; 29/30 inicializações (a falha é a subfamília 0→1 já conhecida, também vista
   uma vez no lado sem faixas). Triagem de 20+20 (não substitui o A/B): q/s +1,8% na horda e +1,3% em Gaia, sem
