@@ -13,4 +13,5 @@ privada foi publicada.
 - Taxa geral da GPU sem resposta: estimativa parcial, com registros incompletos.
 - Tempo de montagem, espaço em disco e requisitos finais do instalador: a medir.
 - Comparação com o RPCS3 nas condições atuais: não feita.
-- Registro formal da autorização de Arnaldo Lima: pendente.
+- Autorização de Arnaldo Lima para o `ascension-native`: concedida, conforme confirmação do mantenedor. Formalização
+  pública dos termos (arquivo `LICENSE` no repositório de origem, pelo próprio autor): ainda não feita.

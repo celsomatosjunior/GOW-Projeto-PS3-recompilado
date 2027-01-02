@@ -13,7 +13,7 @@ Anthropic.
 | Renderizador RSX do [RPCS3](https://github.com/RPCS3/rpcs3) | equipe e colaboradores do RPCS3 | GPL-2.0 | desenha a imagem (Vulkan), incorporado ao executável por uma ponte |
 | Ponte do RSX e componentes do ps3kit | **Arnaldo Lima** | GPL-2.0 (pasta da ponte) e MIT (demais componentes) | integração do RSX do RPCS3 ao runtime, ganchos do GCM, memória de vídeo, gravação e reprodução de trabalhos das SPUs |
 | [God of War: Ascension para PC](https://github.com/arnaldolima1/gow-ascension-pc) | **Arnaldo Lima** e colaboradores (incluindo otavix010) | MIT | modelo e principal referência técnica; ideias e trechos adaptados com origem registrada |
-| Componente de índices da EDGE (ascension-native) | **Arnaldo Lima** | sem arquivo de licença; uso autorizado pelo autor | usado só no PC de desenvolvimento; publicação depende de licença explícita |
+| Componente de índices da EDGE (`ascension-native`) | **Arnaldo Lima** | uso no projeto autorizado diretamente pelo autor (ver abaixo); o repositório de origem ainda não tem arquivo `LICENSE` | descompressão de índices da EDGE; créditos e origem preservados |
 | Dear ImGui | Omar Cornut e colaboradores | MIT | via ponte do RSX |
 | glslang, asmjit, stb | respectivos autores | BSD-3-Clause e outras; Zlib; MIT/domínio público | dependências do renderizador |
 | FFmpeg | projeto FFmpeg | LGPL | decodificação dos vídeos do jogo, como bibliotecas dinâmicas |
@@ -22,8 +22,20 @@ Anthropic.
 
 Arnaldo Lima autorizou o uso, a adaptação e a publicação, no projeto, dos componentes dele aqui incorporados, com os
 créditos devidos. O ps3kit original completo não é republicado. Os créditos dele e de todos os colaboradores são
-mantidos nos arquivos adaptados, nesta página e no programa. 📋 Um registro público formal dessa autorização (licença ou
-nota no repositório dele) está pendente para o lançamento.
+mantidos nos arquivos adaptados, nesta página e no programa.
+
+Sobre o componente `ascension-native`:
+
+> O uso do componente `ascension-native` neste projeto foi autorizado diretamente por Arnaldo Lima, conforme confirmação
+> do mantenedor Celso Matos. Seus créditos e a origem do componente devem ser preservados. A inclusão de um arquivo
+> `LICENSE` no repositório de origem, pelo próprio Arnaldo, é a forma prevista de registrar publicamente os termos dessa
+> autorização.
+
+- **Autorização:** já concedida pelo autor.
+- **Formalização pública dos termos:** prevista por um arquivo `LICENSE` incluído pelo próprio Arnaldo no repositório de
+  origem. Este projeto não define esses termos nem escolhe uma licença em nome dele.
+- As obrigações de licença dos demais componentes (ps3recomp, RPCS3, ps3kit e os outros desta página) continuam valendo
+  e são tratadas separadamente.
 
 ## Referências e inspiração (sem cópia de código)
 

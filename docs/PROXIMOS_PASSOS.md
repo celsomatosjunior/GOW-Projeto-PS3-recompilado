@@ -9,7 +9,9 @@
 4. 📋 Validar a montagem completa a partir de cada versão suportada do jogo.
 5. 📋 Controles PS4, PS5 e Xbox; saves e logs isolados; fechamento seguro.
 6. 📋 Testes em Windows limpo e em outros PCs.
-7. 📋 Registro público da autorização de Arnaldo Lima e das obrigações de licença, incluindo as fontes correspondentes.
+7. 📋 Obrigações de licença de todos os componentes, incluindo as fontes correspondentes. A autorização de Arnaldo Lima
+   para o `ascension-native` já foi concedida; a formalização pública dos termos, por um arquivo `LICENSE` no repositório
+   de origem, cabe a ele.
 8. 📋 Publicação como pré-lançamento, com a lista de problemas conhecidos.
 
 ## Desempenho (rumo a 45 e 60 q/s)
