@@ -1,3 +1,5 @@
+🇧🇷 **Português** | 🇺🇸 [English](README.en.md)
+
 # God of War III — Recompilação Nativa para PC
 
 Projeto independente de **recompilação estática** de **God of War III**, originalmente lançado para PlayStation 3, com o
