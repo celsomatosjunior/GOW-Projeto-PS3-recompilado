@@ -18,6 +18,8 @@ dizer que a medição não conseguiu separar o efeito do ruído — não que a m
 | C3 | dividir o lock global em 64 faixas | não aprovado; suspenso | desligado |
 | Alocador de registradores (EDGE) | menos valores na pilha | opções geram código igual ou sem vantagem | encerrado |
 | AVX-512 | mais registradores vetoriais | o processador de medição não tem | não aplicável; pode ser reavaliado em PCs com AVX-512 |
+| Laço 52A4 nativo (wid 4) | trocar um laço traduzido por código nativo | exato, mas horda +0,93% e Gaia +0,77%, sem benefício demonstrado (01/01/2027) | não integrado |
+| Teto de 120 quadros | limitar a taxa de quadros | inconclusivo (01/01/2027) | não integrado |
 
 ## Ideias que não ajudaram e não devem ser repetidas sem hipótese nova
 

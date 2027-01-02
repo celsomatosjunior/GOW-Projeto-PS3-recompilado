@@ -12,6 +12,8 @@ ruído, e travadas raras só aparecem com muitas execuções.
    de entrar.
 4. **Triagem:** poucas rodadas em cada cenário, para decidir se vale uma série longa.
 5. **Comparação oficial (A/B):** 60 pares por cenário, número fixado antes, sem prolongar depois de ver o resultado.
+   Desde 29/12/2026, no benchmark v1.5: janela de 60 s na horda e 30 s no início de Gaia, a partir de um sinal objetivo
+   de início do combate.
 6. **Estabilidade:** combates e saves; cada mudança entra com uma chave para desligar.
 
 ## Critério de decisão (vigente desde 26/12/2026)
@@ -40,10 +42,17 @@ ruído, e travadas raras só aparecem com muitas execuções.
 - Correção da travada da abertura (label 0x51, subfamília 1→2): mecanismo reproduzido e corrigido (5/5 travadas sem a
   correção, 0/5 com ela, com o problema ampliado), 180/180 inicializações e 64 combates limpos.
 - Saves: criar, carregar e o autosave por checkpoint, conferidos em 18/11/2026.
+- Benchmark v1.5 (29/12/2026): validado por uma comparação A/A e por um teste de sensibilidade antes de ser adotado.
+- EDGE em 4 SPUs (30/12/2026): A/B de 60 pares por cenário, benefício nos dois cenários, 0 falhas em 242 rodadas.
+- Encerramento limpo (30/12/2026): fechar a janela termina sem erro em 10/10 no menu, no carregamento, em combate e perto
+  do save; 30/30 inicializações.
+- Launcher 0.3-teste (02/01/2027), num PC e em pasta com acento: montagem do zero, jogo e saves 6/6, 30/30
+  inicializações, PC sem Visual Studio recusado, cancelamento e retomada.
 
 ## Limites do que foi testado ❔
 
-- Uma única máquina de medição; outros PCs não foram testados formalmente.
+- Uma única máquina de medição; outros PCs e Windows limpo não foram testados formalmente.
+- Desempenho do jogo montado pelo launcher pelo protocolo oficial (só há uma comparação preliminar).
 - Dois cenários e uma dificuldade nas medições.
 - Campanha depois da Tumba de Ares.
 - Áudio, sem teste próprio.

@@ -1,6 +1,6 @@
 # Desempenho
 
-## Resultado atual (referência)
+## Resultado de referência (v1.4)
 
 Medição de 23/12/2026, protocolo v1.4, janela de 120 s a partir do início dos ataques, cache de shaders quente.
 Máquina: **AMD Ryzen 9 5950X + AMD Radeon RX 9070 XT**, Windows.
@@ -14,12 +14,36 @@ Máquina: **AMD Ryzen 9 5950X + AMD Radeon RX 9070 XT**, Windows.
 - **p99:** 99% dos quadros ficam abaixo desse tempo.
 - **Quadros ≥ 50 ms:** engasgos perceptíveis.
 
-Esses números valem para essa máquina e essas cenas. Outros PCs podem ter resultados bem diferentes. Uma instalação feita
-só a partir das fontes, sem os dados locais do PC de desenvolvimento, deu cerca de 19 q/s em 02/12/2026, numa cena
-diferente; essa diferença está sendo investigada para o beta público ❔.
+Esses números valem para essa máquina e essas cenas. Outros PCs podem ter resultados bem diferentes.
 
 No uso normal, fora do protocolo, o desempenho oscila com a cena; relatos de jogo ficam entre ~39 e ~45 q/s, sem medição
 formal.
+
+## Benchmark v1.5 (desde 29/12/2026)
+
+A partir de 29/12/2026, as comparações usam uma janela de medição mais curta, que começa num sinal objetivo do início do
+combate: **60 s na horda e 30 s no início de Gaia**. É uma série nova: os números **não se comparam** com os de 120 s da
+tabela acima.
+
+| Cenário | Base da comparação (q/s) | EDGE em 4 SPUs | IC 97,5% |
+|---|---|---|---|
+| Horda de Gaia (60 s) | 37,86 | **+1,33%** | +0,11% a +2,55% |
+| Início de Gaia (30 s) | 36,77 | **+2,00%** | +1,15% a +2,84% |
+
+A/B de 60 pares por cenário, em 29–30/12/2026, com 0 falhas em 242 rodadas. A EDGE em 4 SPUs foi integrada e está ligada
+por padrão desde 30/12. Nessa janela, a versão atual fica em torno de 37,5 a 38,5 q/s nos dois cenários.
+
+## O jogo montado pelo launcher 🧪
+
+O jogo montado pelo GOW3 Launcher, no PC do jogador, ainda não chega ao desempenho da versão de desenvolvimento. Numa
+comparação preliminar de 6 pares por cenário (02/01/2027, benchmark v1.5), o pacote de teste ficou cerca de **5,8% abaixo
+na horda e 7,1% abaixo em Gaia**. É um indício, não a medição oficial de 60 pares.
+
+O código do jogo traduzido, a libsre e o compilador são os mesmos nos dois. Uma triagem mede separadamente cada uma das
+oito diferenças encontradas entre eles (perfis de otimização, ajustes de funções, núcleos nativos da EDGE, dados do
+executor, módulos de trabalho gerados na montagem, biblioteca gráfica e versão do runtime). Nenhuma causa foi atribuída
+ainda. Parte dessas diferenças depende de dados gerados a partir do jogo, que não podem ir no pacote; nesses casos, a
+saída é o launcher gerá-los no PC do próprio jogador.
 
 ## Como é medido
 
@@ -40,14 +64,14 @@ formal.
 | 10/12 | v1.4, Gaia | 38,06 / 38,27 | início do protocolo atual |
 | 17/12 | v1.4, Gaia | 39,18 / 39,22 | executor nativo da wid 4 |
 | 23/12 | v1.4, Gaia | 39,53 / 39,89 | envio à GPU a cada 250 desenhos |
+| 30/12 | v1.5, Gaia | +1,33% / +2,00% | EDGE em 4 SPUs (janela nova, outra série) |
 
 Números de fases diferentes não se comparam diretamente (cena, contador e protocolo mudaram).
 
 ## Em andamento 🧪
 
-- **Benchmark v1.5:** janela de medição mais curta (a partir de um sinal objetivo de início do combate), em validação. Se
-  adotada, será uma série nova, não comparável à v1.4.
-- **EDGE em 4 SPUs:** protótipo funcional; ganho de velocidade ainda não medido.
+- **Triagem do desempenho do launcher**, descrita acima.
+- **Próximo alvo de desempenho:** o código traduzido dos trabalhos da EDGE, que ainda guarda muitos valores na pilha.
 
 ## Onde o tempo vai (diagnóstico de 22–24/12)
 

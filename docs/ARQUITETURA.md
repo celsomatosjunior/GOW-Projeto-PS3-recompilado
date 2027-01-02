@@ -47,12 +47,12 @@ duas instâncias ("principal" e "Little"):
 
 | Lista | O que faz | SPUs ao mesmo tempo |
 |---|---|---|
-| EDGE (wids 8–10) | geometria | até 3 |
+| EDGE (wids 8–10) | geometria | até 4 (desde 30/12/2026) |
 | RenderJobs (7) | preparação da renderização | até 3 |
 | BatchJobList (5) | lotes diversos | até 2 |
 | ModelServerPrep (4) | preparação de modelos; cada trabalho depende do anterior | 1 |
 
-Uma quarta SPU para a EDGE está em teste 🧪.
+Desde 30/12/2026, a EDGE usa uma quarta SPU ✅: o runtime monta o anel de saída que faltava e, se algo não bater, não liga a quarta SPU.
 
 ## Memória e sincronização
 

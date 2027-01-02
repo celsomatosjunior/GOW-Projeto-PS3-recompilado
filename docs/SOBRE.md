@@ -18,7 +18,7 @@ O objetivo é uma versão de PC que rode o jogo completo com boa fluidez, a part
 | 45 quadros reais por segundo | 📋 em aberto |
 | 60 quadros reais por segundo (meta da versão 1.0) | 📋 em aberto |
 | Campanha completa validada | ❔ testada até a Tumba de Ares |
-| Instalação simples para o público | 📋 em preparação — veja [instalação](INSTALACAO.md) |
+| Instalação simples para o público | 🧪 GOW3 Launcher em teste; o primeiro beta será lançado mais tarde — veja [instalação](INSTALACAO.md) |
 
 "Quadros reais" significa quadros efetivamente desenhados pelo jogo, sem geração de quadros nem contagem dupla.
 

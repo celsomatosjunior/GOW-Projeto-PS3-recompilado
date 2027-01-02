@@ -11,12 +11,14 @@ Anthropic.
 |---|---|---|---|
 | [ps3recomp](https://github.com/sp00nznet/ps3recomp) | sp00nznet (Ned Heller) e colaboradores | MIT | o recompilador, o runtime e as bibliotecas do sistema; as mudanças do projeto são aplicadas como patches sobre uma versão fixada |
 | Renderizador RSX do [RPCS3](https://github.com/RPCS3/rpcs3) | equipe e colaboradores do RPCS3 | GPL-2.0 | desenha a imagem (Vulkan), incorporado ao executável por uma ponte |
-| Ponte do RSX e componentes do ps3kit | **Arnaldo Lima** | GPL-2.0 (pasta da ponte) e MIT (demais componentes) | integração do RSX do RPCS3 ao runtime, ganchos do GCM, memória de vídeo, gravação e reprodução de trabalhos das SPUs |
+| Ponte do RSX e componentes do ps3kit | **Arnaldo Lima** | GPL-2.0 (pasta da ponte) e MIT (demais componentes), conforme o `gpu/README.md` e o `LICENSE` do ps3kit (commit `2e972569`); o `LICENSE` é o texto MIT herdado do ps3recomp, sem aviso próprio em nome do Arnaldo | integração do RSX do RPCS3 ao runtime, ganchos do GCM, memória de vídeo, gravação e reprodução de trabalhos das SPUs |
 | [God of War: Ascension para PC](https://github.com/arnaldolima1/gow-ascension-pc) | **Arnaldo Lima** e colaboradores (incluindo otavix010) | MIT | modelo e principal referência técnica; ideias e trechos adaptados com origem registrada |
 | Componente de índices da EDGE (`ascension-native`) | **Arnaldo Lima** | uso no projeto autorizado diretamente pelo autor (ver abaixo); o repositório de origem ainda não tem arquivo `LICENSE` | descompressão de índices da EDGE; créditos e origem preservados |
 | Dear ImGui | Omar Cornut e colaboradores | MIT | via ponte do RSX |
-| glslang, asmjit, stb | respectivos autores | BSD-3-Clause e outras; Zlib; MIT/domínio público | dependências do renderizador |
-| FFmpeg | projeto FFmpeg | LGPL | decodificação dos vídeos do jogo, como bibliotecas dinâmicas |
+| glslang, asmjit, stb, Vulkan Memory Allocator | respectivos autores | BSD-3-Clause e outras; Zlib; MIT/domínio público; MIT | dependências do renderizador |
+| Python | Python Software Foundation | PSF (com a libffi, MIT) | executa o montador do launcher; vai só com os módulos usados, sem OpenSSL nem SQLite |
+| FFmpeg | projeto FFmpeg | LGPL ou GPL, conforme a compilação | decodificação dos vídeos do jogo, como bibliotecas dinâmicas; não vem nos pacotes de teste, e a forma de obtê-lo no beta está em definição |
+| Decodificador AT3 | derivado do FFmpeg | LGPL-2.1 | áudio ATRAC do jogo, no runtime |
 
 ## Autorização de Arnaldo Lima
 
@@ -52,8 +54,9 @@ Sobre o componente `ascension-native`:
 
 - Código e documentação deste projeto: **GPL-2.0-only** ([LICENSE](../LICENSE)).
 - Como o executável liga o renderizador do RPCS3 (GPL-2.0), o executável resultante também fica sob GPL-2.0.
-- Distribuir um programa sob GPL exige oferecer o código-fonte correspondente. 📋 Como isso será atendido no beta público
-  (fontes publicadas junto ao lançamento) está em preparação e será conferido antes da publicação.
+- O pacote do launcher distribui componentes sob GPL e, por isso, leva junto os fontes correspondentes (`fontes.zip`), os
+  textos de cada licença e o SHA-256 de cada arquivo. O executável do jogo nunca é distribuído: ele é gerado no PC de cada
+  jogador. Tudo isso será conferido de novo no pacote final, antes da publicação 🧪.
 - Código sob GPL-3.0 de outros projetos nunca é incorporado.
 
 ## Marcas
