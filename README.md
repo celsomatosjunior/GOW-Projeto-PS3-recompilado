@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/GOW3_capa_README_1280x720.png"
+       alt="God of War III — Recompilação Nativa — Celso Matos Junior"
+       width="900">
+</p>
+
 🇧🇷 **Português** | 🇺🇸 [English](README.en.md)
 
 # God of War III — Recompilação Nativa para PC
